@@ -1,0 +1,9 @@
+# Example portfolio configuration (CLI flags override these values).
+tickers: [AAPL, MSFT, NVDA]
+amounts: [5000, 3000, 2000]          # dollars, same order as tickers
+confidence_levels: [0.95, 0.99]
+horizons: [1, 10]                    # trading days
+lookback_days: 504                   # trading days of history (~2 years)
+n_paths: 10000                       # Monte Carlo VaR paths
+risk_free_rate: 0.04                 # annual, used as Monte Carlo drift
+seed: 42

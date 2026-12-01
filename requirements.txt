@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+plotly>=6.0
+rich>=13.0
+PyYAML>=6.0
+streamlit>=1.40
+pyarrow>=14.0  # parquet cache
+pytest>=8.0

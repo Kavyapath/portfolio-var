@@ -1,0 +1,13 @@
+# Dark theme matching the Plotly figures (src/kalman_plots.py palette)
+[theme]
+base = "dark"
+primaryColor = "#19c3e6"
+backgroundColor = "#262a33"
+secondaryBackgroundColor = "#2f343f"
+codeBackgroundColor = "#1f232b"
+textColor = "#d7dae0"
+linkColor = "#19c3e6"
+borderColor = "#3a3f4b"
+showWidgetBorder = true
+baseRadius = "6px"
+chartCategoricalColors = ["#19c3e6", "#ff6a13", "#54d38a", "#ffd21f", "#c586c0", "#ff4d5e", "#b4b8c0"]
